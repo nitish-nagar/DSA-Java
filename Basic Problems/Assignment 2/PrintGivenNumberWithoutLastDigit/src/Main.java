@@ -11,7 +11,7 @@ public class Main {
         System.out.println("Enter the number: ");
         int a = sc.nextInt();
         int lastDigit = Math.abs(a % 10);
-        int numberWithoutLastDigit = a - lastDigit;
+        int numberWithoutLastDigit = (a - lastDigit) / 10;
         System.out.println("Number without the Last Digit: " + numberWithoutLastDigit);
         sc.close();
     }
